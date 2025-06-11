@@ -186,6 +186,15 @@
     <None Include=".gitignore" />
     <None Include="FinalScene.ppm" />
     <None Include="README.md" />
+    <None Include="src\renderImages\cornelBox.ppm" />
+    <None Include="src\renderImages\cornelBox3.ppm" />
+    <None Include="src\renderImages\imageNext.ppm" />
+    <None Include="src\renderImages\imageNext1.ppm" />
+    <None Include="src\renderImages\imageNext2.ppm" />
+    <None Include="src\renderImages\quad.ppm" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="src\renderImages\uws.jpg" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
