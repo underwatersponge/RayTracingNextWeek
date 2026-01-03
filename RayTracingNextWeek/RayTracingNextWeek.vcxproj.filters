@@ -1,0 +1,187 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="bvh">
+      <UniqueIdentifier>{6563880B-D16C-887C-5AE8-9E7CC6F0937C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cam">
+      <UniqueIdentifier>{F664880B-626E-887C-EBE9-9E7C57F2937C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="mat">
+      <UniqueIdentifier>{878F880B-F398-887C-7C14-9F7CE81C947C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="mat\light">
+      <UniqueIdentifier>{8EFCED66-FA66-A2DD-43A5-5383AF4E8032}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shape">
+      <UniqueIdentifier>{F6B45A10-62C9-82C1-2B4B-2621971E7FF2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shape\bbox">
+      <UniqueIdentifier>{302B8A7A-1CE3-CBC7-85EA-A42371C166B8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shape\instance">
+      <UniqueIdentifier>{BA40D7D7-A60E-CBDD-8FA2-3B047B0FA742}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="tex">
+      <UniqueIdentifier>{D6AD880B-42B7-887C-CB32-9F7C373B947C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="tex\load">
+      <UniqueIdentifier>{4561BC03-312E-170F-5A47-05B746734C9D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="tex\noise">
+      <UniqueIdentifier>{43DF6C7B-AF49-21F2-F887-D2976431FF46}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="third">
+      <UniqueIdentifier>{C0EF6C10-2C04-95C1-F585-3821615991F2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="utility">
+      <UniqueIdentifier>{79DE5C48-E5BD-DBE3-EED5-66BA5A344245}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\bvh\BVHNode.h">
+      <Filter>bvh</Filter>
+    </ClInclude>
+    <ClInclude Include="src\cam\Camera.h">
+      <Filter>cam</Filter>
+    </ClInclude>
+    <ClInclude Include="src\mat\Dielectric.h">
+      <Filter>mat</Filter>
+    </ClInclude>
+    <ClInclude Include="src\mat\Isotropic.h">
+      <Filter>mat</Filter>
+    </ClInclude>
+    <ClInclude Include="src\mat\Lambertian.h">
+      <Filter>mat</Filter>
+    </ClInclude>
+    <ClInclude Include="src\mat\MaterialBase.h">
+      <Filter>mat</Filter>
+    </ClInclude>
+    <ClInclude Include="src\mat\Metal.h">
+      <Filter>mat</Filter>
+    </ClInclude>
+    <ClInclude Include="src\mat\light\DiffuseLIght.h">
+      <Filter>mat\light</Filter>
+    </ClInclude>
+    <ClInclude Include="src\shape\ConstantMedium.h">
+      <Filter>shape</Filter>
+    </ClInclude>
+    <ClInclude Include="src\shape\HitTableList.h">
+      <Filter>shape</Filter>
+    </ClInclude>
+    <ClInclude Include="src\shape\Quad.h">
+      <Filter>shape</Filter>
+    </ClInclude>
+    <ClInclude Include="src\shape\Sphere.h">
+      <Filter>shape</Filter>
+    </ClInclude>
+    <ClInclude Include="src\shape\bbox\AABB.h">
+      <Filter>shape\bbox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\shape\instance\RotateY.h">
+      <Filter>shape\instance</Filter>
+    </ClInclude>
+    <ClInclude Include="src\shape\instance\Translate.h">
+      <Filter>shape\instance</Filter>
+    </ClInclude>
+    <ClInclude Include="src\tex\CheckerTexture.h">
+      <Filter>tex</Filter>
+    </ClInclude>
+    <ClInclude Include="src\tex\ImageTexture.h">
+      <Filter>tex</Filter>
+    </ClInclude>
+    <ClInclude Include="src\tex\NoiseTexture.h">
+      <Filter>tex</Filter>
+    </ClInclude>
+    <ClInclude Include="src\tex\SolidColor.h">
+      <Filter>tex</Filter>
+    </ClInclude>
+    <ClInclude Include="src\tex\Texture.h">
+      <Filter>tex</Filter>
+    </ClInclude>
+    <ClInclude Include="src\tex\load\RTWImage.h">
+      <Filter>tex\load</Filter>
+    </ClInclude>
+    <ClInclude Include="src\tex\noise\Perlin.h">
+      <Filter>tex\noise</Filter>
+    </ClInclude>
+    <ClInclude Include="src\third\stb_image.h">
+      <Filter>third</Filter>
+    </ClInclude>
+    <ClInclude Include="src\utility\Color.h">
+      <Filter>utility</Filter>
+    </ClInclude>
+    <ClInclude Include="src\utility\Interval.h">
+      <Filter>utility</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\bvh\BVHNode.cpp">
+      <Filter>bvh</Filter>
+    </ClCompile>
+    <ClCompile Include="src\cam\Camera.cpp">
+      <Filter>cam</Filter>
+    </ClCompile>
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\mat\Dielectric.cpp">
+      <Filter>mat</Filter>
+    </ClCompile>
+    <ClCompile Include="src\mat\Isotropic.cpp">
+      <Filter>mat</Filter>
+    </ClCompile>
+    <ClCompile Include="src\mat\Lambertian.cpp">
+      <Filter>mat</Filter>
+    </ClCompile>
+    <ClCompile Include="src\mat\Metal.cpp">
+      <Filter>mat</Filter>
+    </ClCompile>
+    <ClCompile Include="src\mat\light\DiffuseLIght.cpp">
+      <Filter>mat\light</Filter>
+    </ClCompile>
+    <ClCompile Include="src\shape\ConstantMedium.cpp">
+      <Filter>shape</Filter>
+    </ClCompile>
+    <ClCompile Include="src\shape\HitTableList.cpp">
+      <Filter>shape</Filter>
+    </ClCompile>
+    <ClCompile Include="src\shape\Quad.cpp">
+      <Filter>shape</Filter>
+    </ClCompile>
+    <ClCompile Include="src\shape\Sphere.cpp">
+      <Filter>shape</Filter>
+    </ClCompile>
+    <ClCompile Include="src\shape\bbox\AABB.cpp">
+      <Filter>shape\bbox</Filter>
+    </ClCompile>
+    <ClCompile Include="src\shape\instance\RotateY.cpp">
+      <Filter>shape\instance</Filter>
+    </ClCompile>
+    <ClCompile Include="src\shape\instance\Translate.cpp">
+      <Filter>shape\instance</Filter>
+    </ClCompile>
+    <ClCompile Include="src\tex\CheckerTexture.cpp">
+      <Filter>tex</Filter>
+    </ClCompile>
+    <ClCompile Include="src\tex\ImageTexture.cpp">
+      <Filter>tex</Filter>
+    </ClCompile>
+    <ClCompile Include="src\tex\NoiseTexture.cpp">
+      <Filter>tex</Filter>
+    </ClCompile>
+    <ClCompile Include="src\tex\SolidColor.cpp">
+      <Filter>tex</Filter>
+    </ClCompile>
+    <ClCompile Include="src\tex\noise\Perlin.cpp">
+      <Filter>tex\noise</Filter>
+    </ClCompile>
+    <ClCompile Include="src\third\imp_stbImage.cpp">
+      <Filter>third</Filter>
+    </ClCompile>
+    <ClCompile Include="src\utility\Color.cpp">
+      <Filter>utility</Filter>
+    </ClCompile>
+    <ClCompile Include="src\utility\Interval.cpp">
+      <Filter>utility</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
