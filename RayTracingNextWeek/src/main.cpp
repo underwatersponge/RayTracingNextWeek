@@ -20,7 +20,7 @@
 //#define under // use for manySphere fun
 
 // switch scene ==============
-//#define one
+#define one
 //#define two
 //#define three
 //#define four
@@ -28,7 +28,7 @@
 //#define six
 //#define seven
 //#define eight
-#define nine
+//#define nine
 
 void bouncingSpheres() {
 
@@ -523,7 +523,7 @@ int main() {
     cornell_smoke();
 #endif // eight
 #ifdef nine
-    final_scene(200, 150, 30);
+    final_scene(800, 500, 20);
 #endif // nine
 
 
